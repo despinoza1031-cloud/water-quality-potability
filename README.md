@@ -30,4 +30,8 @@ water-quality-potability/
 ├── notebooks/
 │   └── EDA.ipynb
 ├── requirements.txt
-└── README.md
+└── README.md 
+```
+
+## Enlace App
+[Water Quality Potability en Render](https://water-quality-potability.onrender.com)
